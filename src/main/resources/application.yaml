@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: AiService
+
+  ai:
+    openai:
+      api-key: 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
+      base-url: https://openrouter.ai/api
+      chat:
+        options:
+          model: qwen/qwen-2.5-coder-32b-instruct:free
+          temperature: 0.7
+      init:
+        chat:
+          include:false
+
